@@ -1,0 +1,85 @@
+@charset "UTF-8";
+
+[position] {
+  position: attr(position type(<string>), static)
+}
+
+[offset] {
+  offset: attr(offset type(<length>), 0)
+}
+
+[top] {
+  top: attr(top type(<length>), 0)
+}
+
+[bottom] {
+  bottom: attr(bottom type(<length>), 0)
+}
+
+[left] {
+  left: attr(left type(<length>), 0)
+}
+
+[right] {
+  right: attr(right type(<length>), 0)
+}
+
+[m] {
+  margin: attr(m type(<length>), 0)
+}
+
+[my] {
+  margin-top: attr(my type(<length>), 0);
+  margin-bottom: attr(my type(<length>), 0);
+}
+
+[mx] {
+  margin-left: attr(mx type(<length>), 0);
+  margin-right: attr(mx type(<length>), 0);
+}
+
+[ml] {
+  margin-left: attr(ml type(<length>), 0)
+}
+
+[mt] {
+  margin-top: attr(mt type(<length>), 0)
+}
+
+[mr] {
+  margin-right: attr(mr type(<length>), 0)
+}
+
+[mb] {
+  margin-bottom: attr(mb type(<length>), 0)
+}
+
+[p] {
+  padding: attr(p type(<length>), 0)
+}
+
+[py] {
+  padding-top: attr(py type(<length>), 0);
+  padding-bottom: attr(py type(<length>), 0);
+}
+
+[px] {
+  padding-left: attr(px type(<length>), 0);
+  padding-right: attr(px type(<length>), 0);
+}
+
+[pl] {
+  padding-left: attr(pl type(<length>), 0)
+}
+
+[pt] {
+  padding-top: attr(pt type(<length>), 0)
+}
+
+[pr] {
+  padding-right: attr(pr type(<length>), 0)
+}
+
+[pb] {
+  padding-bottom: attr(pb type(<length>), 0)
+}

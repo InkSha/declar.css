@@ -1,0 +1,113 @@
+/*
+Custom CSS Attributes
+
+Use `attr()` to set custom attributes.
+
+Support Chrome 133+、Edge 133+、Opera 118+ only.
+
+Enable chrome://flags/#enable-experimental-web-platform-features
+*/
+@charset "UTF-8";
+@import "./position.module.css";
+@import "./font.module.css";
+
+[width] {
+  width: attr(width type(<length>), auto)
+}
+
+[height] {
+  height: attr(height type(<length>), auto)
+}
+
+[display] {
+  display: attr(display type(<string>), block)
+}
+
+[flex] {
+  display: flex;
+}
+
+[grid] {
+  display: grid;
+}
+
+[flex-wrap] {
+  flex-wrap: attr(flex-wrap type(<string>), nowrap)
+}
+
+[flex-direction] {
+  flex-direction: attr(flex-direction type(<string>), row)
+}
+
+[flex-flow] {
+  flex-flow: attr(flex-flow type(<string>), row nowrap)
+}
+
+[col] {
+  &:not([flex-flow]) {
+    justify-content: attr(col type(flex-start | flex-end | center), flex-start)
+  }
+
+  &[flex][flex-flow="row"] {
+    justify-content: attr(col type(flex-start | flex-end | center), flex-start)
+  }
+
+  &[flex][flex-flow="row-reverse"] {
+    justify-content: attr(col type(flex-start | flex-end | center), flex-end)
+  }
+
+  &[flex][flex-flow="column"] {
+    align-items: attr(col type(<string>), stretch)
+  }
+
+  &[flex][flex-flow="column-reverse"] {
+    align-items: attr(col type(<string>), stretch)
+  }
+
+  &[grid] {
+    grid-template-columns: attr(col type(<string>), 1fr)
+  }
+
+}
+
+[row] {
+  &[flex][flex-flow="row"] {
+    align-items: attr(row type(<string>), stretch)
+  }
+
+  &[flex][flex-flow="row-reverse"] {
+    align-items: attr(row type(<string>), stretch)
+  }
+
+  &[flex][flex-flow="column"] {
+    justify-content: attr(row type(<string>), flex-start)
+  }
+
+  &[flex][flex-flow="column-reverse"] {
+    justify-content: attr(row type(<string>), flex-end)
+  }
+}
+
+[bg] {
+  background: attr(bg type(<color>), unset)
+}
+
+[bg-color] {
+  background-color: attr(bg-color type(<color>), unset);
+}
+
+[bg-image] {
+  background-image: attr(bg-image type(<string>), none)
+}
+
+[bg-size] {
+  background-size: attr(bg-size type(<string>), cover)
+}
+
+[bg-position] {
+  background-position: attr(bg-position type(<string>), center)
+}
+
+[bg-repeat] {
+  background-repeat: attr(bg-repeat type(<string>), no-repeat)
+}

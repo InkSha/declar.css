@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+[font] {
+  font-family: attr(font type(<string>), sans-serif)
+}
+
+[weight] {
+  font-weight: attr(weight type(<integer>), 400)
+}
+
+[size] {
+  font-size: attr(size type(<length>), 0)
+}
+
+[color] {
+  color: attr(color type(<color>), black)
+}
+
+[line-height] {
+  line-height: attr(line-height type(normal | <number> | <length> | <percentage>), 100%)
+}
